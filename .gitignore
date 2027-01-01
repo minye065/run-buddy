@@ -1,1 +1,5 @@
-.\history 
+# KiCad local history and autosave
+.history/
+_restore_backup*/
+*-backups/
+*.bak
